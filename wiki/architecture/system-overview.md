@@ -22,6 +22,7 @@ A pnpm monorepo of TypeScript apps on Cloudflare ([[0001-cloudflare-workers-and-
                                ▼
  editors ─Access/Google─▶ apps/api (Worker, D1 medlib-content-*, R2 medlib-media-*)
                            ├─ serves apps/admin at /admin/
+                           ├─ /mcp ◀── Claude (claude.ai connector, Claude Code)
                            └─ /v1/admin/* ◀── apps/mcp (local, stdio) ◀── Claude
 ```
 
@@ -31,7 +32,7 @@ A pnpm monorepo of TypeScript apps on Cloudflare ([[0001-cloudflare-workers-and-
 | `apps/miniapp` | Cloudflare Pages | static JSON or the content API; `localStorage` | [[progress-sync]] |
 | `apps/api` | Worker | content D1, R2 for lesson pictures, logs | [[content-api]] |
 | `apps/admin` | served by the API at `/admin/` | through the API | [[admin-access-and-roles]] |
-| `apps/mcp` | the developer's machine | through the API | [[mcp-server]] |
+| `apps/mcp` | inside the API Worker at `/mcp`, or on the developer's machine | through the API's rules | [[mcp-server]] |
 | `packages/shared` | — | types and validators used by all | [[content-model]] |
 
 - Two separate databases: the bot's (materials) and the content one (study app). They do not

@@ -7,6 +7,7 @@ sources:
   - medlib:README.md
   - medlib:apps/api/src
   - medlib:apps/api/migrations
+  - raw/sources/2026-12-12-mcp-hosted-at-api-brief.md
 ---
 
 # Content API (`apps/api`)
@@ -22,6 +23,7 @@ that variable the app still reads `apps/miniapp/public/data`.
 | `GET /v1/catalog`, `/v1/topics/<s>/<t>`, `/v1/media/<key>` | everyone | cached (catalog and topics a minute, media a year, immutable) |
 | `/v1/admin/*` | Access + role | content, users, media upload, logs; see [[admin-access-and-roles]] |
 | `/v1/me/progress` | Telegram users | `GET`/`PUT`/`DELETE`; see [[progress-sync]] |
+| `/mcp` | Access + role | MCP tools over Streamable HTTP; see [[mcp-server]] (medlib#29, not merged) |
 
 The full route table is in medlib's README ("Content API"). Do not copy it here.
 

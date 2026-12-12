@@ -1,5 +1,5 @@
 ---
-title: "Runbook: connect the MCP server to a deployed API"
+title: "Runbook: connect the local stdio MCP server to a deployed API"
 type: runbook
 status: draft
 updated: 2026-12-12
@@ -8,7 +8,10 @@ sources:
   - raw/sources/2026-12-12-mcp-server-brief.md
 ---
 
-# Runbook: connect the MCP server to a deployed API
+# Runbook: connect the local stdio MCP server to a deployed API
+
+Only for the stdio server. To use Claude from claude.ai or with your own sign-in, use the hosted
+`/mcp` instead: [[runbook-connect-claude-to-hosted-mcp]].
 
 **Done by a person.** Agents must not create tokens, change Access policies or deploy. None of these
 steps has been done yet, and the flow has not been tested end to end (status `draft`).

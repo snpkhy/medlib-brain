@@ -38,7 +38,8 @@ A web app that opens as a **Telegram Mini App** from the bot and also works as a
 
 - **Admin** — editors write subjects, topics, questions, lessons and mock exams
   ([[admin-access-and-roles]]).
-- **MCP server** — Claude edits the same content through the admin API ([[mcp-server]]).
+- **MCP server** — Claude edits the same content under the admin's rules, from claude.ai or Claude
+  Code ([[mcp-server]]).
 
 ## Principles
 
