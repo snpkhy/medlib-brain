@@ -55,6 +55,7 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 - [[api-tests-share-d1-rows]] — unique ids per test
 - [[catalog-cache-is-60-seconds]] — public reads are cached
 - [[workers-types-have-no-opaqueredirect]] — detect redirects by status in Worker code
+- [[stateless-mcp-must-refuse-get]] — 405 on GET, or idle MCP clients reconnect every second
 - [[generated-data-is-not-edited-by-hand]] — change the script, not the JSON
 - [[local-bot-and-tunnels]] — placeholders, Vite host header, changing tunnel URLs
 
