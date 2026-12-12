@@ -1,0 +1,39 @@
+---
+title: Open questions
+type: product
+status: verified
+updated: 2026-12-12
+sources:
+  - raw/sources/2026-12-12-mcp-server-brief.md
+---
+
+# Open questions
+
+Things nobody has answered yet. When one is answered, move the answer into the right page, delete
+the line here, and log it.
+
+## Product
+
+- Why Cloudflare Workers + D1 over other hosting? Which options were compared? ([[0001-cloudflare-workers-and-d1]])
+- Why one build for Mini App and website rather than two apps? ([[0004-one-build-mini-app-and-website]])
+- Why Access policies were not used for rights, and why lessons avoid HTML — the reasons in
+  [[0005-access-for-identity-users-table-for-roles]] and [[0006-lessons-as-markdown-subset]] are
+  inferred, not confirmed.
+- Were server-side merge or version checks considered for progress? ([[0007-progress-last-write-wins-with-client-merge]])
+- When will sign-in and sync come to the website, and with what (Telegram login, Google)?
+- Which clinical subjects will STEP 2 draw from?
+- What is the order for bot phases 2–6 now that the study app exists?
+
+## MCP server
+
+- Not yet tested against a deployed API, a real service token, or Claude Desktop.
+- Can a cache between the server and the API make the "already exists" check stale?
+  ([[catalog-cache-is-60-seconds]])
+- Should there be a draft/review state, so content from Claude does not go live at once?
+- Should lessons and deleting subjects, topics and exams be exposed?
+- Why did the seed step leave the catalog empty in an isolated smoke test?
+  ([[runbook-isolated-api-smoke-test]])
+
+## Related
+
+- [[product-status]]

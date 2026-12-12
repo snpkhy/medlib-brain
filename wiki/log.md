@@ -1,0 +1,15 @@
+---
+title: Log
+type: product
+status: verified
+updated: 2026-12-12
+sources:
+  - raw/sources/2026-12-12-mcp-server-brief.md
+---
+
+# Log
+
+Append-only. Newest at the bottom. `- YYYY-MM-DD · who · what · <link to the page>`
+
+- 2026-12-12 · Claude (brain session) · created the brain from medlib's SPEC, README, AGENTS and code · [[index]]
+- 2026-12-12 · Claude (brain session) · ingested the MCP server brief from the session that built it · [[mcp-server]]
