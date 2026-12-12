@@ -10,7 +10,8 @@ sources:
 
 # 0008: The MCP server is a local, thin layer over the admin API
 
-**Status:** Accepted · 2026-12-12
+**Status:** Accepted · 2026-12-12 · The "local stdio only" part is superseded by
+[[0011-host-mcp-in-the-api-worker]]
 
 ## Context
 

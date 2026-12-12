@@ -5,6 +5,7 @@ status: verified
 updated: 2026-12-12
 sources:
   - raw/sources/2026-12-12-mcp-server-brief.md
+  - raw/sources/2026-12-12-mcp-hosted-at-api-brief.md
 ---
 
 # Open questions
@@ -27,8 +28,13 @@ the line here, and log it.
 ## MCP server
 
 - Not yet tested against a deployed API, a real service token, or Claude Desktop.
-- Can a cache between the server and the API make the "already exists" check stale?
-  ([[catalog-cache-is-60-seconds]])
+- Is Access Managed OAuth on the Zero Trust free plan? The docs do not say.
+  ([[0012-access-managed-oauth-for-mcp]])
+- Once Managed OAuth is on, does the admin's browser sign-in still work? (The docs say only
+  non-browser clients get the 401.) Not checked on dev.
+- Real sign-in from a claude.ai connector, and the exact claude.ai callback URL. Not checked.
+- Stdio server only: can a cache between it and the API make the "already exists" check stale?
+  ([[catalog-cache-is-60-seconds]]; the hosted route reads D1 and is not affected)
 - Should there be a draft/review state, so content from Claude does not go live at once?
 - Should lessons and deleting subjects, topics and exams be exposed?
 - Why did the seed step leave the catalog empty in an isolated smoke test?

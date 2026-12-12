@@ -7,6 +7,7 @@ sources:
   - medlib:README.md
   - medlib:apps/bot/src
   - raw/sources/2026-12-12-mcp-server-brief.md
+  - raw/sources/2026-12-12-mcp-hosted-at-api-brief.md
 ---
 
 # Product status
@@ -44,8 +45,9 @@ Built: content routes, admin with roles, lessons with pictures (R2), logs, Teleg
 
 ## MCP server (`apps/mcp`)
 
-PR medlib#29, CI green, **not merged**. Tested only locally; not tested against a deployed API, a real
-service token, or Claude Desktop. See [[mcp-server]].
+PR medlib#29, **not merged**: the local stdio server, and the same tools hosted in the API Worker at
+`/mcp`. Tested locally and in workerd; not yet on a deployed API, with Managed OAuth, from a
+claude.ai connector, with a real service token, or from Claude Desktop. See [[mcp-server]].
 
 ## Deploys
 

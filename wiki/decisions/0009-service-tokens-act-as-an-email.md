@@ -10,7 +10,8 @@ sources:
 
 # 0009: An Access service token acts as a listed email with a role
 
-**Status:** Accepted · 2026-12-12
+**Status:** Accepted · 2026-12-12 · Since [[0011-host-mcp-in-the-api-worker]], needed only for the
+local stdio server against a deployed API
 
 ## Context
 
