@@ -17,6 +17,8 @@ description: Turn a new source in raw/ (notes, feedback, a spec, a chat, a brief
    - Link new pages from at least one existing page and add them to `wiki/index.md`.
 5. Append one line per page touched to `wiki/log.md`.
 6. Run `node scripts/lint.mjs` and fix what it reports.
-7. Commit: `ingest: <source name>`. Report which pages changed and which questions stayed open.
+7. On a `docs/ingest-<source>` branch, commit `ingest: <source name>`, push, and open a pull request
+   with `medlib PR: none` at the top. Report its URL, which pages changed and which questions stayed
+   open.
 
 A single source often touches 5–15 pages. Prefer updating a page to adding a near-duplicate.

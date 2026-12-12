@@ -78,5 +78,11 @@ to them.
 
 - Small, separate commits: `wiki: add gotcha about …`, `ingest: feedback from …`, `lint: fix links`.
 - Run `node scripts/lint.mjs` before every commit; CI runs it too.
-- Pushing straight to `main` is fine for wiki edits. Use a pull request for changes to
-  `AGENTS.md`, `templates/`, `scripts/` or `.claude/skills/`.
+- Every change reaches `main` through a pull request. A person merges it.
+- **A change that comes with a medlib change** goes on a branch with **the same name** as the medlib
+  branch. Its pull request starts with `medlib PR: <url>`, and the medlib pull request links back on
+  its `Brain:` line. Merge it when the medlib one is merged; close it if that one is closed. If the
+  branch already has a pull request, push to it.
+- **A change of its own** (ingest, lint, answers saved by a query) uses a `docs/…` branch and says
+  `medlib PR: none` in its pull request.
+- See [[0010-brain-changes-travel-with-medlib-prs]] in the wiki.

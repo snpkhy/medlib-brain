@@ -13,4 +13,5 @@ Append-only. Newest at the bottom. `- YYYY-MM-DD · who · what · <link to the 
 
 - 2026-12-12 · Claude (brain session) · created the brain from medlib's SPEC, README, AGENTS and code · [[index]]
 - 2026-12-12 · Claude (brain session) · ingested the MCP server brief from the session that built it · [[mcp-server]]
+- 2026-12-12 · Claude (brain session) · brain changes now go through pull requests linked to medlib ones · [[0010-brain-changes-travel-with-medlib-prs]]
 - 2026-12-12 · Claude (brain session) · MCP tools hosted at /mcp with Access Managed OAuth (medlib#29) · [[0011-host-mcp-in-the-api-worker]]

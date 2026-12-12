@@ -41,6 +41,7 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 - [[0007-progress-last-write-wins-with-client-merge]] — simple server, merge in the app
 - [[0008-mcp-thin-layer-over-admin-api]] — MCP goes through the API, never the database
 - [[0009-service-tokens-act-as-an-email]] — programs sign in as a listed email with a role
+- [[0010-brain-changes-travel-with-medlib-prs]] — a medlib change and its brain change are linked pull requests
 - [[0011-host-mcp-in-the-api-worker]] — the same MCP tools at `/mcp` in the API Worker
 - [[0012-access-managed-oauth-for-mcp]] — Access is the OAuth server for MCP clients
 

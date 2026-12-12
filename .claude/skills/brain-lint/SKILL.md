@@ -13,6 +13,8 @@ description: Health-check the medlib brain wiki - stale facts, contradictions wi
    - Two pages saying different things → fix the wrong one.
 3. Check `open-questions.md`: anything now answered by the code or a page? Move the answer.
 4. Look for missing pages: a term used on three or more pages without its own entry.
-5. Log every change, commit `lint: <summary>`, and report what changed and what needs a person.
+5. Log every change. On a `docs/lint-<date>` branch, commit `lint: <summary>`, push, and open a
+   pull request with `medlib PR: none` at the top. Report its URL, what changed and what needs a
+   person.
 
 Never rewrite an accepted ADR; supersede it with a new one.
