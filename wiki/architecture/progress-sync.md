@@ -2,11 +2,12 @@
 title: Progress sync
 type: architecture
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - medlib:README.md
   - medlib:apps/miniapp/src/lib/sync.ts
   - medlib:apps/miniapp/src/lib/merge.ts
+  - medlib:apps/miniapp/src/lib/progress.ts
   - medlib:apps/api/src/progress.ts
   - medlib:apps/api/src/telegram.ts
 ---
@@ -14,7 +15,7 @@ sources:
 # Progress sync
 
 Progress (`State` in `apps/miniapp/src/lib/progress.ts`: answers, days, mock exams, read lessons,
-the unfinished test, theme, language) is always kept in `localStorage`. **Inside Telegram**, and only
+the unfinished test, theme, language, course) is always kept in `localStorage`. **Inside Telegram**, and only
 in a build with `VITE_CONTENT_API`, it is also saved in the content API, one row per Telegram user.
 Website users have no sync yet.
 
@@ -26,8 +27,10 @@ Website users have no sync yet.
 2. On start, and two seconds after a change: `GET` the saved state → merge with the local one →
    `PUT` the result. Offline or on error, keep going with `localStorage` and retry later.
 3. **Merge** (`lib/merge.ts`): the later answer to each question wins; days, mock exams and read
-   lessons are united; theme and language come from the device that chose them last; an unfinished
-   test stays on its device.
+   lessons are united; theme and language come from the device that chose them last; the course
+   too, but with its own date (`courseAt`), so a later theme change on a device holding an old
+   course does not bring it back. Skipping the course question is not dated. An unfinished test
+   stays on its device.
 4. **Reset**: `DELETE` clears the state and stores `resetAt`. A reset made offline is sent before
    the next read, with the time it was made. A device that sees a newer `resetAt` drops what it
    recorded before that time (keeps theme and language), and the same filter runs on the fetched

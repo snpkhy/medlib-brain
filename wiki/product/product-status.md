@@ -2,7 +2,7 @@
 title: Product status
 type: product
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - medlib:README.md
   - medlib:apps/bot/src
@@ -31,7 +31,7 @@ What exists on 2026-12-12. Update this page when something ships.
 ## Study app (`apps/miniapp`)
 
 Built: all five tabs, lessons before tests, 3D atlas (bones, joints, muscles), ECG simulator,
-calculators, reading from the content API when built with `VITE_CONTENT_API`, and progress sync for
+calculators, the student's own course (on branch `feat/miniapp-course`, not merged), reading from the content API when built with `VITE_CONTENT_API`, and progress sync for
 Telegram users ([[progress-sync]]).
 
 Subjects in the catalog: anatomy, chemistry, biology, English, histology, Latin, physics. STEP 2 has

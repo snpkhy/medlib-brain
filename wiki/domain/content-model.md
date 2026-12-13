@@ -30,6 +30,10 @@ Catalog
   (`subject_courses`). Editors set them in the admin; the migration left existing subjects on no
   course ([[0013-editors-assign-subjects-to-courses]]). The catalog has `courses` only for a
   subject on at least one course, so the static files (no courses) keep the same shape.
+- In the study app the student's course only **filters what is shown**: the home screen lists that
+  course's subjects (all the others stay one tap away), STEP 1 opens from the 3rd course and STEP 2
+  from the 5th, and progress is never split by course. No chosen course, or a catalog where no
+  subject has one, means no filtering (`medlib:apps/miniapp/src/lib/course.ts`).
 - `position` orders rows inside their parent. `updated_by` stores the editor's email.
 - `o` and `e` have the same length: one explanation per option. `a` is an index into `o`.
 - English is optional everywhere and exists only where the source had it. Never translate
