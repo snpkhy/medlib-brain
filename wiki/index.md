@@ -44,6 +44,7 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 - [[0010-brain-changes-travel-with-medlib-prs]] — a medlib change and its brain change are linked pull requests
 - [[0011-host-mcp-in-the-api-worker]] — the same MCP tools at `/mcp` in the API Worker
 - [[0012-access-managed-oauth-for-mcp]] — Access is the OAuth server for MCP clients
+- [[0013-editors-assign-subjects-to-courses]] — subjects ↔ courses 1–6, set by editors, never guessed
 
 ## Gotchas
 

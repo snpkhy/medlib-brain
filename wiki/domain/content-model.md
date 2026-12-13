@@ -2,10 +2,11 @@
 title: Content model
 type: domain
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - medlib:packages/shared/src/content.ts
   - medlib:apps/api/migrations/0001_content.sql
+  - medlib:apps/api/migrations/0008_subject_courses.sql
   - medlib:README.md
 ---
 
@@ -16,7 +17,7 @@ The study content lives in the content D1 database and is described by shared ty
 
 ```
 Catalog
-├── subjects[]      id, name {uk, en?}
+├── subjects[]      id, name {uk, en?}, courses? (1–6, content API only)
 │   └── topics[]    id, num, title {uk, en?}, ns[] (question numbers), lesson?
 │       ├── questions[]   n, q, o[], e[], a, en? {q, o, e}
 │       └── lesson        {uk, en?}  (Markdown subset)
@@ -25,6 +26,10 @@ Catalog
 
 - Keys: subject `id`; topic `(subject_id, id)`; question `(subject_id, topic_id, n)`.
 - Deleting a subject deletes its topics, and a topic its questions (`ON DELETE CASCADE`).
+- A subject is taught on zero or more **courses** (years of study 1–6), many to many
+  (`subject_courses`). Editors set them in the admin; the migration left existing subjects on no
+  course ([[0013-editors-assign-subjects-to-courses]]). The catalog has `courses` only for a
+  subject on at least one course, so the static files (no courses) keep the same shape.
 - `position` orders rows inside their parent. `updated_by` stores the editor's email.
 - `o` and `e` have the same length: one explanation per option. `a` is an index into `o`.
 - English is optional everywhere and exists only where the source had it. Never translate

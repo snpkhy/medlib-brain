@@ -2,7 +2,7 @@
 title: Content API
 type: architecture
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - medlib:README.md
   - medlib:apps/api/src
@@ -34,6 +34,9 @@ The full route table is in medlib's README ("Content API"). Do not copy it here.
   Every answer has `x-request-id`; editors quote it when something fails.
 - **Lesson pictures** go to R2, named by SHA-256, PNG/JPEG/WebP/GIF up to 2 MB checked by first
   bytes; SVG refused.
+- **Courses** of a subject: `PUT /v1/admin/subjects/<id>/courses` replaces the whole list
+  (`{courses: [1, 2]}`, `[]` for none); logged as a change of the subject with the old and new
+  list. See [[content-model]].
 - Admin request bodies are capped at 64 KB; progress `PUT` at 1 MB.
 - Without Access settings the admin routes answer 503; without `BOT_TOKEN` the progress routes
   answer 503.

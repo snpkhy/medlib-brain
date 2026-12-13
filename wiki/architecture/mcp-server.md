@@ -2,7 +2,7 @@
 title: MCP server
 type: architecture
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - raw/sources/2026-12-12-mcp-server-brief.md
   - raw/sources/2026-12-12-mcp-hosted-at-api-brief.md
@@ -41,6 +41,8 @@ Left out on purpose: lessons, users, deleting subjects, topics or exams. Those s
 
 ## Behaviour
 
+- `save_subject` takes an optional `courses` list (1–6) and saves it after the subject; left
+  out, the stored courses stay. `list_catalog` shows each subject's `courses`.
 - Input is checked with the shared validators (`@medlib/shared`) before anything is written.
 - Tool arguments are strict (`z.strictObject`): an unknown argument is an error, not dropped.
 - A save refuses to overwrite an existing item unless the call says `replace: true`. The hosted route
