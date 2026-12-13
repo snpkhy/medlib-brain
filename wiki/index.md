@@ -2,7 +2,7 @@
 title: Index
 type: product
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - medlib:README.md
 ---
@@ -49,6 +49,8 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 
 - [[telegram-cannot-read-channel-history]] — old posts by forwarding, deletions on failed copy
 - [[telegram-callback-data-64-bytes]] — keep callback data tiny
+- [[sqlite-null-needs-is]] — `IS ?` so «Без курсу» (NULL course) matches
+- [[catalog-lists-an-album-once]] — group album rows into one catalog item
 - [[workers-free-plan-limits]] — 10 ms CPU, 100k requests, 50 subrequests
 - [[windows-crlf-breaks-biome]] — format only changed files on Windows
 - [[mcp-stdout-is-the-protocol]] — log to stderr, run with `pnpm --silent`

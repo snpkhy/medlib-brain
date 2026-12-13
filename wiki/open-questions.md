@@ -2,7 +2,7 @@
 title: Open questions
 type: product
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - raw/sources/2026-12-12-mcp-server-brief.md
   - raw/sources/2026-12-12-mcp-hosted-at-api-brief.md
@@ -42,6 +42,10 @@ the line here, and log it.
 - Should `/mcp` check the `Origin` header? Left out for now: the content-type check already blocks
   simple browser requests, and Access sits in front.
 - Should lessons and deleting subjects, topics and exams be exposed?
+- Bot catalog: list materials oldest first (built so) or newest first? Waits for the owner.
+- The bot will read and change the shared course through the content API: service binding or
+  HTTPS with a shared secret? Until then the course lives in the bot's D1
+  (`apps/bot/src/services/user-course.ts`).
 - Why did the seed step leave the catalog empty in an isolated smoke test?
   ([[runbook-isolated-api-smoke-test]])
 
