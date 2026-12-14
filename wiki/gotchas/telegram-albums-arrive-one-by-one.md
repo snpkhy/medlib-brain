@@ -20,6 +20,8 @@ sources:
 - Nothing says an album is complete. A "no subject" notice sent for the first item could be out of
   date when the caption arrives with a later one.
 - Forwarding an album gives it a new `media_group_id`.
+- An untagged item that was never imported and arrives alone from the channel cannot be linked to
+  items imported by forwarding: they carry different group ids.
 - A forward of a post that the channel itself forwarded from elsewhere points to the first source,
   so the bot cannot import it.
 - A GIF arrives with `document` set as well as `animation`, so it looks like a file.
@@ -30,8 +32,9 @@ sources:
 - Only items without hashtags of their own copy. They take the metadata of the tagged item with
   the lowest `message_id` (`materials.has_hashtags`), so arrival order does not matter.
 - Send no "без предмета" (no subject) alert for album posts.
-- Keep the stored group id when a post is forwarded again.
+- Keep the stored group id when a post is forwarded again. A channel post or edit carries the real
+  id, which replaces a forwarded one.
 - Skip GIFs. A forward with nothing to index gets a 🤷 reaction, so the admin knows it was not
   imported.
 
-Related: [[telegram-cannot-read-channel-history]] · [[0002-files-stay-in-telegram]]
+Related: [[webhook-errors-lose-channel-posts]] · [[telegram-cannot-read-channel-history]] · [[0002-files-stay-in-telegram]]

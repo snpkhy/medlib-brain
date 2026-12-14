@@ -48,6 +48,7 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 ## Gotchas
 
 - [[telegram-cannot-read-channel-history]] — old posts by forwarding, deletions on failed copy
+- [[webhook-errors-lose-channel-posts]] — no retry and no `bot.catch` in webhook mode
 - [[telegram-albums-arrive-one-by-one]] — album items are separate updates; forwards change the group id
 - [[telegram-callback-data-64-bytes]] — keep callback data tiny
 - [[workers-free-plan-limits]] — 10 ms CPU, 100k requests, 50 subrequests
