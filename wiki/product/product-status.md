@@ -2,7 +2,7 @@
 title: Product status
 type: product
 status: verified
-updated: 2026-12-13
+updated: 2026-12-14
 sources:
   - medlib:README.md
   - medlib:apps/bot/src
@@ -12,7 +12,7 @@ sources:
 
 # Product status
 
-What exists on 2026-12-13. Update this page when something ships.
+What exists on 2026-12-14. Update this page when something ships.
 
 ## Bot (`apps/bot`)
 
