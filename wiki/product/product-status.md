@@ -2,7 +2,7 @@
 title: Product status
 type: product
 status: verified
-updated: 2026-12-12
+updated: 2026-12-13
 sources:
   - medlib:README.md
   - medlib:apps/bot/src
@@ -21,12 +21,14 @@ What exists on 2026-12-12. Update this page when something ships.
 | 1                | skeleton, `/health`, `/webhook`, `/start`      | ✅ built                   |
 | 2                | indexing channel posts, hashtags, import       | ⏳ not started             |
 | 3                | membership check and delivery                  | ⏳ not started             |
-| 4                | catalog navigation                             | ⏳ not started             |
+| 4                | catalog by course                              | ✅ built, not merged yet   |
 | 5                | FTS5 search                                    | ⏳ not started             |
 | 6                | admin commands                                 | ⏳ not started             |
 | 7                | Mini App                                       | ✅ built as `apps/miniapp` |
 
 `/start` already says what is in the study app and shows a **🧪 Тести** button that opens it.
+The catalog (Курс → Предмет → Тип → materials, 8 per page, newest post first) remembers each user's last course in the
+bot's own D1 (`user_course`), until the content API can share it with the study app.
 
 ## Study app (`apps/miniapp`)
 
