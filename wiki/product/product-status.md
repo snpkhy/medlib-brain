@@ -27,7 +27,7 @@ What exists on 2026-12-12. Update this page when something ships.
 | 7                | Mini App                                       | ✅ built as `apps/miniapp` |
 
 `/start` already says what is in the study app and shows a **🧪 Тести** button that opens it.
-The catalog (Курс → Предмет → Тип → materials, 8 per page) remembers each user's last course in the
+The catalog (Курс → Предмет → Тип → materials, 8 per page, newest post first) remembers each user's last course in the
 bot's own D1 (`user_course`), until the content API can share it with the study app.
 
 ## Study app (`apps/miniapp`)

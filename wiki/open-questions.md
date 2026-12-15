@@ -42,7 +42,6 @@ the line here, and log it.
 - Should `/mcp` check the `Origin` header? Left out for now: the content-type check already blocks
   simple browser requests, and Access sits in front.
 - Should lessons and deleting subjects, topics and exams be exposed?
-- Bot catalog: list materials oldest first (built so) or newest first? Waits for the owner.
 - The bot will read and change the shared course through the content API: service binding or
   HTTPS with a shared secret? Until then the course lives in the bot's D1
   (`apps/bot/src/services/user-course.ts`).
