@@ -2,7 +2,7 @@
 title: Product status
 type: product
 status: verified
-updated: 2026-12-12
+updated: 2026-12-15
 sources:
   - medlib:README.md
   - medlib:apps/bot/src
@@ -20,7 +20,7 @@ What exists on 2026-12-12. Update this page when something ships.
 | ---------------- | ---------------------------------------------- | -------------------------- |
 | 1                | skeleton, `/health`, `/webhook`, `/start`      | ✅ built                   |
 | 2                | indexing channel posts, hashtags, import       | ⏳ not started             |
-| 3                | membership check and delivery                  | ⏳ not started             |
+| 3                | membership check and delivery                  | ✅ built, [[bot-access-and-delivery]] |
 | 4                | catalog navigation                             | ⏳ not started             |
 | 5                | FTS5 search                                    | ⏳ not started             |
 | 6                | admin commands                                 | ⏳ not started             |

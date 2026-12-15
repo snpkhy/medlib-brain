@@ -29,6 +29,7 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 - [[admin-access-and-roles]] — Cloudflare Access + users table, service tokens, local sign-in
 - [[progress-sync]] — how Telegram users' progress is saved, merged and reset
 - [[mcp-server]] — Claude's tools for editing content: hosted at `/mcp` and local stdio
+- [[bot-access-and-delivery]] — who may use the bot, the membership cache, copy delivery, deleted posts
 
 ## Decisions
 
@@ -48,6 +49,7 @@ Read this first. One line per page. Agents keep it complete (`node scripts/lint.
 ## Gotchas
 
 - [[telegram-cannot-read-channel-history]] — old posts by forwarding, deletions on failed copy
+- [[grammy-catch-never-runs-on-webhook]] — use `errorBoundary`, not `bot.catch`, in the Worker
 - [[telegram-callback-data-64-bytes]] — keep callback data tiny
 - [[workers-free-plan-limits]] — 10 ms CPU, 100k requests, 50 subrequests
 - [[windows-crlf-breaks-biome]] — format only changed files on Windows
