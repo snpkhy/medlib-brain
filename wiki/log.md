@@ -18,3 +18,4 @@ Append-only. Newest at the bottom. `- YYYY-MM-DD · who · what · <link to the 
 - 2026-12-12 · Claude (brain session) · MCP review fixes: 405 on GET, merging replace, strict args, paged get_topic; race and Origin left open (medlib#29) · [[mcp-server]]
 - 2026-12-15 · Claude (brain session) · bot phase 3: membership check and cache, copy delivery, deleted posts, errorBoundary (medlib#35) · [[bot-access-and-delivery]]
 - 2026-12-15 · Claude (brain session) · gotcha: bot.catch never runs under webhookCallback (medlib#35) · [[grammy-catch-never-runs-on-webhook]]
+- 2026-12-16 · Claude (crew worker) · optional join button for non-members, `CHANNEL_INVITE_URL` · [[bot-access-and-delivery]]

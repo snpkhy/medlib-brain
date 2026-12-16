@@ -2,11 +2,12 @@
 title: Bot access and delivery
 type: architecture
 status: verified
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - medlib:SPEC.md
   - medlib:apps/bot/src/handlers/access.ts
   - medlib:apps/bot/src/services/membership.ts
+  - medlib:apps/bot/src/env.ts
   - medlib:apps/bot/src/handlers/delivery.ts
   - medlib:apps/bot/src/services/delivery.ts
   - medlib:apps/bot/src/lib/telegram-errors.ts
@@ -28,6 +29,13 @@ the channel for this call to work.
 
 Telegram answers `400 user not found` for someone it has never seen in the channel. The bot treats
 that as "not a member" and shows the join instructions. Any other error goes to the error boundary.
+
+## The join button
+
+A non-member gets a refusal message. When `CHANNEL_INVITE_URL` is set (an `https://t.me/` link),
+the refusal carries a button to join the channel. When it is empty, there is no button and the text
+tells the user to ask a channel admin for a link. A person fills the real link in: anyone who has it
+can join the channel, so it is not committed.
 
 ## The cache
 
