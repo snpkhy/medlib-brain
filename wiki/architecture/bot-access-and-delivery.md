@@ -37,6 +37,9 @@ the refusal carries a button to join the channel. When it is empty, there is no 
 tells the user to ask a channel admin for a link. A person fills the real link in: anyone who has it
 can join the channel, so it is not committed.
 
+A link in any other form is logged and hides the button. It does not throw: the config is read on
+every update, so one typo in an optional variable would stop the whole bot.
+
 ## The cache
 
 The answer is stored in `membership_cache`. Only a **member** row is reused, for
