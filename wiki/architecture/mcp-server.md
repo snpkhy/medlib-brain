@@ -2,7 +2,7 @@
 title: MCP server
 type: architecture
 status: verified
-updated: 2026-12-12
+updated: 2026-12-17
 sources:
   - raw/sources/2026-12-12-mcp-server-brief.md
   - raw/sources/2026-12-12-mcp-hosted-at-api-brief.md
@@ -15,7 +15,7 @@ sources:
 
 # MCP server
 
-The same 8 tools let Claude read and edit study content, in two ways. Both go through the content
+The same 10 tools let Claude read and edit study content, in two ways. Both go through the content
 API's rules, so edits are validated, role-checked and logged like edits in the admin
 ([[0008-mcp-thin-layer-over-admin-api]]).
 
@@ -34,10 +34,18 @@ API's rules, so edits are validated, role-checked and logged like edits in the a
 | Kind | Tools |
 | ---- | ----- |
 | read | `whoami`, `list_catalog`, `get_topic` (paged: 20 questions by default, `from`, `limit` ≤ 50; answers `total` and `next`; the lesson only on the first page) |
-| write | `save_subject`, `save_topic`, `save_question`, `save_exam` |
+| write | `save_subject`, `save_topic`, `save_question`, `save_exam`, `set_subject_courses`, `set_course_subjects` |
 | delete | `delete_question` |
 
 Left out on purpose: lessons, users, deleting subjects, topics or exams. Those stay in the admin.
+
+Course edits have their own tools, so changing which years a subject is on does not need
+`save_subject` with its name and `replace: true`. `set_subject_courses` sets all the courses of one
+subject (`[]` takes it off every course). `set_course_subjects` adds subjects to one course or
+removes them from it, keeping their other courses, like the admin's "Courses" screen. Both write only
+subjects that change, and an unknown id stops the call before any write. `set_course_subjects` sends
+one request per subject, so an API failure part way leaves the earlier ones saved; running the call
+again finishes it.
 
 ## Behaviour
 
