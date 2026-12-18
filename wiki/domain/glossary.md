@@ -36,7 +36,7 @@ Terms as medlib uses them. Ukrainian first where the product shows Ukrainian.
 | ---- | ------- |
 | **Channel** | The private Telegram channel with study files. Only its members may use the bot. |
 | **Material** | One indexed channel post: file metadata, title, caption, subject, course, type. |
-| **Course** (курс) | Year of study, 1–6, from `#1курс` … `#6курс` or `#курс1`. |
+| **Course** (курс) | Year of study, 1–6, from `#1курс` … `#6курс` or `#курс1`. In the content API a subject has a list of courses ([[content-model]]). |
 | **Type** | `лекція` lecture, `методичка` study_guide, `тести` tests, `презентація` presentation, `практична` practical, `конспект` notes, `підручник` textbook, `питання` questions. The DB stores the English key. |
 | **Alias** | Another hashtag for a subject, e.g. `#анат`, `#фарма`. |
 | **Import by forwarding** | An admin forwards old channel posts to the bot to index them ([[telegram-cannot-read-channel-history]]). |
